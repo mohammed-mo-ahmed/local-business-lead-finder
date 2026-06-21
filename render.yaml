@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: local-business-lead-finder
+    env: docker
+    repo: https://github.com/YOUR_USERNAME/YOUR_REPO
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PUPPETEER_SKIP_CHROMIUM_DOWNLOAD
+        value: "true"
+      - key: PUPPETEER_EXECUTABLE_PATH
+        value: /usr/bin/chromium
+      - key: NODE_ENV
+        value: production
